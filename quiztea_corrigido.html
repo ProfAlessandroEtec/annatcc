@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz - Transtorno do Espectro Autista (TEA)</title>
+  <style>
+    body {
+      background-color: #ccf2ff;
+      font-family: Arial, sans-serif;
+      color: #003366;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background-color: #ffffff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #004080;
+    }
+    .question {
+      margin-bottom: 30px;
+    }
+    .question p {
+      font-weight: bold;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+    .options {
+      margin-left: 20px;
+    }
+    .options label {
+      display: block;
+      margin-bottom: 8px;
+      cursor: pointer;
+    }
+    button {
+      background-color: #0066cc;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0052a3;
+    }
+    #resultScreen {
+      display: none;
+      text-align: center;
+    }
+    #resultScreen h2 {
+      color: #004080;
+    }
+    #resultScreen p {
+      font-size: 18px;
+      margin-top: 20px;
+    }
+  </style>
+<script src="imagem-certificado.js"></script>
+
+</head>
+<body>
+  <!-- Tela do quiz -->
+  <div class="container" id="quizContainer">
+    <h1>Quiz: Transtorno do Espectro Autista (TEA)</h1>
+
+    
+  <!-- Nome do participante -->
+  <div style="margin-bottom:20px;">
+    <label for="nomeUsuario"><b>Digite seu nome para o certificado:</b></label><br>
+    <input type="text" id="nomeUsuario" required style="width:100%;padding:8px;border-radius:8px;border:1px solid #ccc;">
+  </div>
+
+
+    <form id="quizForm">
+      <div class="question">
+        <p>1. O que é o TEA?</p>
+        <div class="options">
+          <label><input type="radio" name="q1" value="a"> Um transtorno genético</label>
+          <label><input type="radio" name="q1" value="b"> Uma condição do neurodesenvolvimento que afeta a forma como a pessoa se comunica, interage socialmente, se comporta e percebe o mundo ao seu redor.</label>
+          <label><input type="radio" name="q1" value="c"> Uma condição que afeta apenas o comportamento</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>2. O que o termo "espectro" significa em Transtorno do Espectro Autista (TEA)?</p>
+        <div class="options">
+          <label><input type="radio" name="q2" value="a"> Refere-se a um conjunto de sintomas idênticos</label>
+          <label><input type="radio" name="q2" value="b"> Refere-se à ampla variedade de manifestações, desde quadros leves até mais complexos</label>
+          <label><input type="radio" name="q2" value="c"> Refere-se a uma condição genética</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>3. Quais são as principais características do TEA?</p>
+        <div class="options">
+          <label><input type="radio" name="q3" value="a"> Dificuldades de comunicação verbal e não verbal</label>
+          <label><input type="radio" name="q3" value="b"> Sensibilidade aumentada a sons, luzes, cheiros, texturas e toques</label>
+          <label><input type="radio" name="q3" value="c"> Resistência a mudanças e apego a rotinas</label>
+          <label><input type="radio" name="q3" value="d"> Todas as alternativas acima</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>4. Como é possível classificar os níveis de suporte para TEA?</p>
+        <div class="options">
+          <label><input type="radio" name="q4" value="a"> Apenas em dois níveis: leve e grave</label>
+          <label><input type="radio" name="q4" value="b"> Em três níveis: leve, moderado e intenso</label>
+          <label><input type="radio" name="q4" value="c"> Em cinco níveis: muito leve, leve, moderado, grave e muito grave</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>5. O que é recomendado para professores de alunos com TEA?</p>
+        <div class="options">
+          <label><input type="radio" name="q5" value="a"> Criar uma rotina estruturada e previsível</label>
+          <label><input type="radio" name="q5" value="b"> Evitar estímulos sensoriais intensos</label>
+          <label><input type="radio" name="q5" value="c"> Oferecer atividades com começo, meio e fim definidos</label>
+          <label><input type="radio" name="q5" value="d"> Todas as alternativas acima</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>6. Qual é a importância da identificação precoce do TEA?</p>
+        <div class="options">
+          <label><input type="radio" name="q6" value="a"> A identificação precoce facilita o tratamento e a inclusão escolar</label>
+          <label><input type="radio" name="q6" value="b"> Não há necessidade de identificação precoce</label>
+          <label><input type="radio" name="q6" value="c"> A identificação precoce é útil apenas para médicos</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>7. Como pode ser descrita a comunicação de alunos com TEA?</p>
+        <div class="options">
+          <label><input type="radio" name="q7" value="a"> Fluente, com expressões faciais</label>
+          <label><input type="radio" name="q7" value="b"> Limitada e com dificuldades de interação</label>
+          <label><input type="radio" name="q7" value="c"> Excessivamente falante e interativa</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>8. O que os professores podem fazer para promover a inclusão dos alunos com TEA?</p>
+        <div class="options">
+          <label><input type="radio" name="q8" value="a"> Utilizar um modelo de ensino único</label>
+          <label><input type="radio" name="q8" value="b"> Realizar ações de acolhimento coletivo e respeitar a diversidade</label>
+          <label><input type="radio" name="q8" value="c"> Ignorar os comportamentos desafiadores</label>
+        </div>
+      </div>
+
+      <div style="text-align:center">
+        <button type="submit">Enviar Respostas</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Tela de resultado -->
+  <div class="container" id="resultScreen">
+    <h1>Resultado do Quiz</h1>
+    <h2 id="scoreText"></h2>
+    <button id="certificadoBtn">Baixar Certificado</button>
+    <button id="retryBtn">Refazer Quiz</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script>
+    const correctAnswers = {
+      q1: 'b',
+      q2: 'b',
+      q3: 'd',
+      q4: 'b',
+      q5: 'd',
+      q6: 'a',
+      q7: 'b',
+      q8: 'b'
+    };
+
+const quizForm      = document.getElementById('quizForm');
+const resultado     = document.getElementById('resultScreen');
+const scoreText = document.getElementById('scoreText');
+const certificadoBtn= document.getElementById('certificadoBtn');
+const nomeInput     = document.getElementById('nomeUsuario');
+
+quizForm.addEventListener('submit', function (event) {
+  event.preventDefault();
+
+  const totalQuestions = Object.keys(correctAnswers).length;
+  let correctCount = 0;
+
+  for (let q in correctAnswers) {
+    const selected = quizForm.elements[q].value;
+    if (selected === correctAnswers[q]) {
+      correctCount++;
+    }
+  }
+
+  const isCertified = correctCount >= 6;
+
+  document.getElementById('quizContainer').style.display = 'none';
+  resultado.style.display = 'block';
+
+  scoreText.textContent = `Você acertou ${correctCount} de ${totalQuestions} perguntas`;
+
+  if (isCertified) {
+    scoreText.textContent += " 🎉 Parabéns! Você pode gerar seu certificado.";
+    certificadoBtn.style.display = 'block';
+  } else {
+    scoreText.textContent += " 😔 Você ainda não atingiu a pontuação necessária para o certificado.";
+    certificadoBtn.style.display = 'none';
+  }
+});
+
+// botão que gera o certificado
+certificadoBtn.addEventListener('click', () => {
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF({ orientation: "landscape", unit: "mm", format: "a4" });
+  const pageW = 297; // A4 Landscape width
+  const pageH = 210; // A4 Landscape height 
+  //const bgDataUrl = "data:image/png;base64,"; // sua imagem em base64 aqui
+  
+
+  // aqui usamos a imagem de fundo enviada
+ // aqui usamos a imagem de fundo enviada
+ if (typeof bgDataUrl !== "undefined" && bgDataUrl) {
+    try {
+      doc.addImage(bgDataUrl, "png", 0, 0, pageW, pageH, undefined, "FAST");
+    } catch(e){}
+  }
+
+  const nomeUsuario = nomeInput.value || "Participante";
+
+  // ----------- TEXTO DO CERTIFICADO AJUSTADO ------------
+  doc.setFont("times", "bold");
+  doc.setFontSize(22);
+  doc.text("Certificado de Conclusão", 148, 50, null, null, "center");
+
+  doc.setFontSize(18);
+  doc.text("Capacitação Docente para o Neurodesenvolvimento", 148, 60, null, null, "center");
+
+  doc.setFontSize(18);
+  doc.text("Certificamos que", 148, 80, null, null, "center");
+
+  doc.setFont("times", "bolditalic");
+  doc.setFontSize(26);
+  doc.text(nomeUsuario, 148, 95, null, null, "center");
+
+  doc.setFont("times", "normal");
+  doc.setFontSize(14);
+  doc.text("Concluiu a Capacitação Docente para o Neurodesenvolvimento,", 148, 115, null, null, "center");
+  doc.text("promovida por NeuroEduca, composta por encontros formativos e atividades digitais,", 148, 123, null, null, "center");
+  doc.text("com avaliação final realizada por meio de um site interativo e um quiz de perguntas.", 148, 131, null, null, "center");
+
+  // 🔽 Tema movido mais para baixo, fora do selo
+  doc.setFont("times", "bold");
+  doc.setFontSize(16);
+  doc.text("A formação abordou o seguinte tema:", 148, 172, null, null, "center");
+
+  doc.setFontSize(18);
+  doc.text("Dislexia", 148, 182, null, null, "center");
+
+  const meses = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+  const hoje = new Date();
+  const dataFormatada = `${hoje.getDate()} de ${meses[hoje.getMonth()]} de ${hoje.getFullYear()}`;
+  doc.setFont("times", "normal");
+  doc.setFontSize(14);
+  doc.text(`Cafelândia - SP, ${dataFormatada}`, 148, 195, null, null, "center");
+
+  doc.setFont("times", "italic");
+  doc.setFontSize(12);
+  doc.text("Desenvolvido por: Lorrayne, Anna Victória, Ana Lívia e Ana Júlia - 3 DS.", 148, 205, null, null, "center");
+
+  // Salvar PDF
+  doc.save("certificado.pdf");
+});
+
+  </script>
+</body>
+</html>

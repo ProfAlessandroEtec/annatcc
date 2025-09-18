@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz – Dislexia</title>
+<style>
+  :root{
+    --verde-fundo:#e7fbe7;
+    --verde-principal:#00803d;
+    --verde-botao:#29a329;
+    --verde-botao-hover:#1f7a1f;
+    --texto-escuro:#003300;
+  }
+  body{
+    background-color:var(--verde-fundo);
+    font-family:Arial, sans-serif;
+    margin:0;
+    padding:20px;
+  }
+  .container{
+    max-width:800px;
+    margin:auto;
+    background:#ffffff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 10px rgba(0,0,0,0.15);
+    color:var(--texto-escuro);
+  }
+  h1{
+    text-align:center;
+    color:var(--verde-principal);
+  }
+  .question{margin-bottom:30px;}
+  .question p{
+    font-weight:bold;
+    font-size:16px;
+    margin-bottom:10px;
+  }
+  .options{margin-left:20px;}
+  .options label{
+    display:block;
+    margin-bottom:8px;
+    cursor:pointer;
+  }
+  button{
+    background:var(--verde-botao);
+    color:#fff;
+    border:none;
+    padding:10px 20px;
+    font-size:16px;
+    border-radius:10px;
+    cursor:pointer;
+  }
+  button:hover{background:var(--verde-botao-hover);}
+  #resultado{ text-align:center; font-weight:bold; margin-top:20px; }
+  #certificadoBtn { display:none; margin:20px auto; }
+</style>
+
+
+<script src="imagem-certificado.js"></script>
+</head>
+<body>
+
+<div class="container" id="quizContainer">
+  <h1>Quiz: Dislexia</h1>
+
+  <!-- Nome do participante -->
+  <div style="margin-bottom:20px;">
+    <label for="nomeUsuario"><b>Digite seu nome para o certificado:</b></label><br>
+    <input type="text" id="nomeUsuario" required style="width:100%;padding:8px;border-radius:8px;border:1px solid #ccc;">
+  </div>
+
+  <form id="quizForm">
+    <!-- PERGUNTAS -->
+    <div class="question">
+      <p>1. O que é a dislexia?</p>
+      <div class="options">
+        <label><input type="radio" name="q1" value="a"> Um transtorno de aprendizagem que afeta a leitura, escrita e ortografia</label>
+        <label><input type="radio" name="q1" value="b"> Um transtorno genético que afeta a fala</label>
+        <label><input type="radio" name="q1" value="c"> Uma dificuldade de visão</label>
+      </div>
+    </div>
+    <div class="question">
+      <p>2. Quais são as principais características da dislexia?</p>
+      <div class="options">
+        <label><input type="radio" name="q2" value="a"> Trocas, omissões ou inversões de letras e sílabas</label>
+        <label><input type="radio" name="q2" value="b"> Dificuldade para compreender textos</label>
+        <label><input type="radio" name="q2" value="c"> Problemas com ortografia e memorização de palavras</label>
+        <label><input type="radio" name="q2" value="d"> Todas as alternativas acima</label>
+      </div>
+    </div>
+    <div class="question">
+      <p>3. Como os professores podem ajudar alunos com dislexia?</p>
+      <div class="options">
+        <label><input type="radio" name="q3" value="a"> Usando fontes com letras grandes e espaçamento adequado</label>
+        <label><input type="radio" name="q3" value="b"> Expondo os alunos a leituras rápidas e sem preparação</label>
+        <label><input type="radio" name="q3" value="c"> Ignorando as dificuldades de leitura e escrita</label>
+      </div>
+    </div>
+    <div class="question">
+      <p>4. O que pode ser uma boa estratégia pedagógica para alunos com dislexia?</p>
+      <div class="options">
+        <label><input type="radio" name="q4" value="a"> Permitir o uso de audiolivros e tecnologia assistiva</label>
+        <label><input type="radio" name="q4" value="b"> Reforçar apenas a forma escrita</label>
+        <label><input type="radio" name="q4" value="c"> Ignorar as dificuldades de aprendizagem</label>
+      </div>
+    </div>
+    <div class="question">
+      <p>5. Qual é a recomendação para a adaptação de avaliações para alunos com dislexia?</p>
+      <div class="options">
+        <label><input type="radio" name="q5" value="a"> Adaptar com tempo estendido ou prova oral</label>
+        <label><input type="radio" name="q5" value="b"> Não adaptar avaliações</label>
+        <label><input type="radio" name="q5" value="c"> Usar apenas provas escritas e complexas</label>
+      </div>
+    </div>
+    <div class="question">
+      <p>6. Em que é importante focar no processo de aprendizagem de alunos com dislexia?</p>
+      <div class="options">
+        <label><input type="radio" name="q6" value="a"> No conteúdo aprendido, e não apenas na forma escrita</label>
+        <label><input type="radio" name="q6" value="b"> No tempo gasto em cada atividade</label>
+        <label><input type="radio" name="q6" value="c"> No número de palavras que eles conseguem ler</label>
+      </div>
+    </div>
+    <div class="question">
+      <p>7. Como os professores podem facilitar a aprendizagem de leitura e escrita de alunos com dislexia?</p>
+      <div class="options">
+        <label><input type="radio" name="q7" value="a"> Trabalhando com jogos, rimas e atividades multissensoriais</label>
+        <label><input type="radio" name="q7" value="b"> Repetindo o mesmo conteúdo de forma exaustiva</label>
+        <label><input type="radio" name="q7" value="c"> Focando apenas em leitura silenciosa</label>
+      </div>
+    </div>
+    <div class="question">
+      <p>8. Qual é uma característica comum dos alunos com dislexia?</p>
+      <div class="options">
+        <label><input type="radio" name="q8" value="a"> Troca de letras ou sílabas durante a leitura</label>
+        <label><input type="radio" name="q8" value="b"> Habilidade em leitura rápida</label>
+        <label><input type="radio" name="q8" value="c"> Dificuldade em matemática</label>
+      </div>
+    </div>
+    <div style="text-align:center">
+      <button type="submit">Enviar Respostas</button>
+    </div>
+  </form>
+  <p id="resultado"></p>
+  <button id="certificadoBtn">Baixar Certificado</button>
+</div>
+
+<!-- jsPDF -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script>
+const correctAnswers = {q1:"a", q2:"d", q3:"a", q4:"a", q5:"a", q6:"a", q7:"a", q8:"a"};
+
+const quizForm      = document.getElementById('quizForm');
+const resultado     = document.getElementById('resultado');
+const certificadoBtn= document.getElementById('certificadoBtn');
+const nomeInput     = document.getElementById('nomeUsuario');
+
+quizForm.addEventListener('submit', function (event) {
+  event.preventDefault();
+
+  const totalQuestions = Object.keys(correctAnswers).length;
+  let correctCount = 0;
+
+  for (let q in correctAnswers) {
+    const selected = quizForm.elements[q].value;
+    if (selected === correctAnswers[q]) {
+      correctCount++;
+    }
+  }
+
+  const isCertified = correctCount >= 6;
+
+  resultado.textContent = `Você acertou ${correctCount} de ${totalQuestions} perguntas.`;
+
+  if (isCertified) {
+    resultado.textContent += " 🎉 Parabéns! Você pode gerar seu certificado.";
+    certificadoBtn.style.display = 'block';
+  } else {
+    resultado.textContent += " 😔 Você ainda não atingiu a pontuação necessária para o certificado.";
+    certificadoBtn.style.display = 'none';
+  }
+});
+
+// botão que gera o certificado
+certificadoBtn.addEventListener('click', () => {
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF({ orientation: "landscape", unit: "mm", format: "a4" });
+  const pageW = 297; // A4 Landscape width
+  const pageH = 210; // A4 Landscape height 
+  //const bgDataUrl = "data:image/png;base64,"; // sua imagem em base64 aqui
+  
+
+  // aqui usamos a imagem de fundo enviada
+ // aqui usamos a imagem de fundo enviada
+ if (typeof bgDataUrl !== "undefined" && bgDataUrl) {
+    try {
+      doc.addImage(bgDataUrl, "png", 0, 0, pageW, pageH, undefined, "FAST");
+    } catch(e){}
+  }
+
+  const nomeUsuario = nomeInput.value || "Participante";
+
+  // ----------- TEXTO DO CERTIFICADO AJUSTADO ------------
+  doc.setFont("times", "bold");
+  doc.setFontSize(22);
+  doc.text("Certificado de Conclusão", 148, 50, null, null, "center");
+
+  doc.setFontSize(18);
+  doc.text("Capacitação Docente para o Neurodesenvolvimento", 148, 60, null, null, "center");
+
+  doc.setFontSize(18);
+  doc.text("Certificamos que", 148, 80, null, null, "center");
+
+  doc.setFont("times", "bolditalic");
+  doc.setFontSize(26);
+  doc.text(nomeUsuario, 148, 95, null, null, "center");
+
+  doc.setFont("times", "normal");
+  doc.setFontSize(14);
+  doc.text("Concluiu a Capacitação Docente para o Neurodesenvolvimento,", 148, 115, null, null, "center");
+  doc.text("promovida por NeuroEduca, composta por encontros formativos e atividades digitais,", 148, 123, null, null, "center");
+  doc.text("com avaliação final realizada por meio de um site interativo e um quiz de perguntas.", 148, 131, null, null, "center");
+
+  // 🔽 Tema movido mais para baixo, fora do selo
+  doc.setFont("times", "bold");
+  doc.setFontSize(16);
+  doc.text("A formação abordou o seguinte tema:", 148, 172, null, null, "center");
+
+  doc.setFontSize(18);
+  doc.text("Dislexia", 148, 182, null, null, "center");
+
+  const meses = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+  const hoje = new Date();
+  const dataFormatada = `${hoje.getDate()} de ${meses[hoje.getMonth()]} de ${hoje.getFullYear()}`;
+  doc.setFont("times", "normal");
+  doc.setFontSize(14);
+  doc.text(`Cafelândia - SP, ${dataFormatada}`, 148, 195, null, null, "center");
+
+  doc.setFont("times", "italic");
+  doc.setFontSize(12);
+  doc.text("Desenvolvido por: Lorrayne, Anna Victória, Ana Lívia e Ana Júlia - 3 DS.", 148, 205, null, null, "center");
+
+  // Salvar PDF
+  doc.save("certificado.pdf");
+});
+</script>
+</body>
+</html>

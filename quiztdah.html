@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz - TDAH</title>
+  <style>
+    body {
+      background-color: #f7c6c6; /* fundo vermelho vivo */
+      font-family: Arial, sans-serif;
+      color: #ffffff;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      color: #000;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    }
+    h1 {
+      text-align: center;
+      color: #cc0000;
+    }
+    .question {
+      margin-bottom: 30px;
+    }
+    .question p {
+      font-weight: bold;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+    .options {
+      margin-left: 20px;
+    }
+    .options label {
+      display: block;
+      margin-bottom: 8px;
+      cursor: pointer;
+    }
+    button {
+      background-color: #cc0000;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #990000;
+    }
+  </style>
+  <script src="imagem-certificado.js"></script>
+</head>
+<body>
+  <div class="container" id="quizContainer">
+    <h1>Quiz: Transtorno do Déficit de Atenção com Hiperatividade (TDAH)</h1>
+
+    <!-- Nome do participante -->
+    <div style="margin-bottom:20px;">
+      <label for="nomeUsuario"><b>Digite seu nome para o certificado:</b></label><br>
+      <input type="text" id="nomeUsuario" required style="width:100%;padding:8px;border-radius:8px;border:1px solid #ccc;">
+    </div>
+
+    <form id="quizForm">
+      <div class="question">
+        <p>1. O que caracteriza o TDAH?</p>
+        <div class="options">
+          <label><input type="radio" name="q1" value="a"> Somente dificuldade de atenção</label>
+          <label><input type="radio" name="q1" value="b"> Desatenção, impulsividade e/ou hiperatividade</label>
+          <label><input type="radio" name="q1" value="c"> Apenas dificuldade de impulsividade</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>2. Qual é uma característica comum de alunos com TDAH?</p>
+        <div class="options">
+          <label><input type="radio" name="q2" value="a"> Dificuldade em manter o foco e concluir tarefas</label>
+          <label><input type="radio" name="q2" value="b"> Facilidade em manter o foco por longos períodos</label>
+          <label><input type="radio" name="q2" value="c"> Preferência por atividades solitárias</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>3. Qual é uma dica para professores de alunos com TDAH?</p>
+        <div class="options">
+          <label><input type="radio" name="q3" value="a"> Oferecer apoio visual como quadros de tarefa e listas</label>
+          <label><input type="radio" name="q3" value="b"> Evitar atividades físicas</label>
+          <label><input type="radio" name="q3" value="c"> Repreender os alunos constantemente</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>4. Como deve ser a abordagem pedagógica para alunos com TDAH?</p>
+        <div class="options">
+          <label><input type="radio" name="q4" value="a"> Focar apenas nas dificuldades do aluno</label>
+          <label><input type="radio" name="q4" value="b"> Criar rotinas claras e sinalizar mudanças com antecedência</label>
+          <label><input type="radio" name="q4" value="c"> Focar apenas nas notas e resultados escolares</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>5. O que é recomendado para professores ao lidar com alunos com TDAH em avaliações?</p>
+        <div class="options">
+          <label><input type="radio" name="q5" value="a"> Não adaptar as avaliações</label>
+          <label><input type="radio" name="q5" value="b"> Adaptar as avaliações com tempo estendido ou uso de provas orais</label>
+          <label><input type="radio" name="q5" value="c"> Fazer avaliações frequentes sem feedback</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>6. O que pode ajudar alunos com TDAH a se concentrarem melhor?</p>
+        <div class="options">
+          <label><input type="radio" name="q6" value="a"> Estar em locais com muitas distrações</label>
+          <label><input type="radio" name="q6" value="b"> Posicionar o aluno em locais com menos distrações</label>
+          <label><input type="radio" name="q6" value="c"> Fazer atividades longas e complexas</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>7. Como deve ser a comunicação com alunos com TDAH?</p>
+        <div class="options">
+          <label><input type="radio" name="q7" value="a"> Usar instruções curtas, claras e objetivas</label>
+          <label><input type="radio" name="q7" value="b"> Usar linguagem complexa e detalhes excessivos</label>
+          <label><input type="radio" name="q7" value="c"> Ignorar os comportamentos impulsivos</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>8. O que pode ajudar a melhorar o desempenho dos alunos com TDAH?</p>
+        <div class="options">
+          <label><input type="radio" name="q8" value="a"> Uso de reforço positivo e valorização dos pequenos progressos</label>
+          <label><input type="radio" name="q8" value="b"> Ignorar o comportamento dos alunos</label>
+          <label><input type="radio" name="q8" value="c"> Pressionar os alunos para resultados rápidos</label>
+        </div>
+      </div>
+
+      <div style="text-align:center">
+        <button type="submit">Enviar Respostas</button>
+      </div>
+    </form>
+
+    <p id="resultado"></p>
+    <button id="certificadoBtn" style="display:none;">Baixar Certificado</button>
+  </div>
+  
+ <!-- jsPDF -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script>
+const correctAnswers = {q1:"b", q2:"a", q3:"a", q4:"b", q5:"b", q6:"b", q7:"a", q8:"a"};
+
+const quizForm      = document.getElementById('quizForm');
+const resultado     = document.getElementById('resultado');
+const certificadoBtn= document.getElementById('certificadoBtn');
+const nomeInput     = document.getElementById('nomeUsuario');
+
+quizForm.addEventListener('submit', function (event) {
+  event.preventDefault();
+
+  const totalQuestions = Object.keys(correctAnswers).length;
+  let correctCount = 0;
+
+  for (let q in correctAnswers) {
+    const selected = quizForm.elements[q].value;
+    if (selected === correctAnswers[q]) {
+      correctCount++;
+    }
+  }
+
+  const isCertified = correctCount >= 6;
+
+  resultado.textContent = `Você acertou ${correctCount} de ${totalQuestions} perguntas.`;
+
+  if (isCertified) {
+    resultado.textContent += " 🎉 Parabéns! Você pode gerar seu certificado.";
+    certificadoBtn.style.display = 'block';
+  } else {
+    resultado.textContent += " 😔 Você ainda não atingiu a pontuação necessária para o certificado.";
+    certificadoBtn.style.display = 'none';
+  }
+});
+
+// botão que gera o certificado
+certificadoBtn.addEventListener('click', () => {
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF({ orientation: "landscape", unit: "mm", format: "a4" });
+  const pageW = 297; 
+  const pageH = 210; 
+
+  // aqui usamos a imagem de fundo enviada
+  if (typeof bgDataUrl !== "undefined" && bgDataUrl) {
+    try {
+      doc.addImage(bgDataUrl, "png", 0, 0, pageW, pageH, undefined, "FAST");
+    } catch(e){}
+  }
+
+  const nomeUsuario = nomeInput.value || "Participante";
+
+  // ----------- TEXTO DO CERTIFICADO AJUSTADO ------------
+  doc.setFont("times", "bold");
+  doc.setFontSize(22);
+  doc.text("Certificado de Conclusão", 148, 50, null, null, "center");
+
+  doc.setFontSize(18);
+  doc.text("Capacitação Docente para o Neurodesenvolvimento", 148, 60, null, null, "center");
+
+  doc.setFontSize(18);
+  doc.text("Certificamos que", 148, 80, null, null, "center");
+
+  doc.setFont("times", "bolditalic");
+  doc.setFontSize(26);
+  doc.text(nomeUsuario, 148, 95, null, null, "center");
+
+  doc.setFont("times", "normal");
+  doc.setFontSize(14);
+  doc.text("Concluiu a Capacitação Docente para o Neurodesenvolvimento,", 148, 115, null, null, "center");
+  doc.text("promovida por NeuroEduca, composta por encontros formativos e atividades digitais,", 148, 123, null, null, "center");
+  doc.text("com avaliação final realizada por meio de um site interativo e um quiz de perguntas.", 148, 131, null, null, "center");
+
+  // 🔽 Tema movido mais para baixo, fora do selo
+  doc.setFont("times", "bold");
+  doc.setFontSize(16);
+  doc.text("A formação abordou o seguinte tema:", 148, 172, null, null, "center");
+
+  doc.setFontSize(18);
+  doc.text("TDAH", 148, 182, null, null, "center");
+
+  const meses = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+  const hoje = new Date();
+  const dataFormatada = `${hoje.getDate()} de ${meses[hoje.getMonth()]} de ${hoje.getFullYear()}`;
+  doc.setFont("times", "normal");
+  doc.setFontSize(14);
+  doc.text(`Cafelândia - SP, ${dataFormatada}`, 148, 195, null, null, "center");
+
+  doc.setFont("times", "italic");
+  doc.setFontSize(12);
+  doc.text("Desenvolvido por: Lorrayne, Anna Victória, Ana Lívia e Ana Júlia - 3 DS.", 148, 205, null, null, "center");
+
+  // Salvar PDF
+  doc.save("certificado.pdf");
+});
+</script>
+</body>
+</html>

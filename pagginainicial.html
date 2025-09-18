@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre a Plataforma</title>
+  <link rel="stylesheet" href="paginainicial.css" />
+</head>
+<body>
+  <script>
+    for (let i = 0; i < 25; i++) {
+      const square = document.createElement('div');
+      square.classList.add('square');
+      square.style.left = `${Math.random() * 100}%`;
+      square.style.animationDelay = `${Math.random() * 8}s`;
+      square.style.backgroundColor = `hsl(${Math.random() * 360}, 70%, 80%)`;
+      document.body.appendChild(square);
+    }  
+  </script>
+
+  <div class="container">
+    <h1>SOBRE A PLATAFORMA</h1>
+    <p><strong>Informações essenciais para professores e gestores educacionais lidarem com alunos que apresentam transtornos do neurodesenvolvimento.</strong></p>
+
+    <div class="box-list">
+      <div class="box-item">
+        <div class="box-title">🧩 TEA (Autismo)</div>
+        <button class="box-button" onclick="location.href='tea.html'">Conheça o universo do espectro autista</button>
+      </div>
+      <div class="box-item">
+        <div class="box-title">🔢 TDAH</div>
+        <button class="box-button" onclick="location.href='tdah.html'">Dicas práticas para lidar com impulsividade e atenção</button>
+      </div>
+      <div class="box-item">
+        <div class="box-title">🏃‍♂️ Dislexia</div>
+        <button class="box-button" onclick="location.href='dislexia.html'">Facilite a leitura e escrita com estratégias acessíveis</button>
+      </div>
+      <div class="box-item">
+        <div class="box-title">🧠 Transtorno Opositor Desafiante</div>
+        <button class="box-button" onclick="location.href='tod.html'">Acolha com empatia e promova o diálogo construtivo</button>
+      </div>
+      <div class="box-item">
+        <div class="box-title">🌈 Transtorno do Processamento Auditivo Central</div>
+        <button class="box-button" onclick="location.href='Auditivo.html'">Apoie a escuta e compreensão em sala de aula</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

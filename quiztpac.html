@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz – TPAC</title>
+
+  
+  <style>
+    :root{
+      --bg-page:        #f4f0ff; 
+      --color-main:     #5c2d91; 
+      --btn-normal:     #7f3fd1;
+      --btn-hover:      #5c2d91; 
+      --text-dark:      #2c184b;
+    }
+    body{
+      background:var(--bg-page);
+      font-family:Arial, sans-serif;
+      color:#ffffff;
+      margin:0;
+      padding:20px;
+    }
+    .container{
+      max-width:800px;
+      margin:auto;
+      background:#ffffff;
+      padding:30px;
+      border-radius:15px;
+      box-shadow:0 0 10px rgba(0,0,0,.15);
+      color:var(--text-dark);
+    }
+    h1{
+      text-align:center;
+      color:var(--color-main);
+    }
+    .question{margin-bottom:30px;}
+    .question p{
+      font-weight:bold;
+      font-size:16px;
+      margin-bottom:10px;
+    }
+    .options{margin-left:20px;}
+    .options label{
+      display:block;
+      margin-bottom:8px;
+      cursor:pointer;
+    }
+    button{
+      background:var(--btn-normal);
+      color:#fff;
+      border:none;
+      padding:10px 20px;
+      font-size:16px;
+      border-radius:10px;
+      cursor:pointer;
+    }
+    button:hover{background:var(--btn-hover);}
+  </style>
+</head>
+<body>
+  <div class="container" id="quizContainer">
+    <h1>Quiz: TPAC (Transtorno do Processamento Auditivo Central)</h1>
+    <form id="quizForm">
+
+      <!-- PERGUNTA 1 -->
+      <div class="question">
+        <p>1. O que é o TPAC?</p>
+        <div class="options">
+          <label><input type="radio" name="q1" value="a"> Uma dificuldade na audição periférica</label>
+          <label><input type="radio" name="q1" value="b"> Uma disfunção na forma como o cérebro interpreta os sons, mesmo quando a audição periférica está normal</label>
+          <label><input type="radio" name="q1" value="c"> Uma condição que afeta a visão</label>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 2 -->
+      <div class="question">
+        <p>2. Quais são as dificuldades comuns em alunos com TPAC?</p>
+        <div class="options">
+          <label><input type="radio" name="q2" value="a"> Dificuldade em compreender instruções orais longas ou complexas</label>
+          <label><input type="radio" name="q2" value="b"> Dificuldade em compreender textos escritos</label>
+          <label><input type="radio" name="q2" value="c"> Dificuldade em realizar cálculos matemáticos</label>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 3 -->
+      <div class="question">
+        <p>3. Como o ambiente escolar pode ser modificado para ajudar alunos com TPAC?</p>
+        <div class="options">
+          <label><input type="radio" name="q3" value="a"> Reduzindo ruídos de fundo para promover um ambiente mais silencioso</label>
+          <label><input type="radio" name="q3" value="b"> Aumentando o volume da voz do professor</label>
+          <label><input type="radio" name="q3" value="c"> Ignorando as dificuldades de audição do aluno</label>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 4 -->
+      <div class="question">
+        <p>4. O que é recomendado para os professores ao dar instruções a alunos com TPAC?</p>
+        <div class="options">
+          <label><input type="radio" name="q4" value="a"> Falar de forma clara e pausada, mantendo contato visual</label>
+          <label><input type="radio" name="q4" value="b"> Falar rapidamente e sem pausa</label>
+          <label><input type="radio" name="q4" value="c"> Não dar instruções verbais</label>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 5 -->
+      <div class="question">
+        <p>5. Qual é a estratégia recomendada para ajudar a compreensão auditiva dos alunos com TPAC?</p>
+        <div class="options">
+          <label><input type="radio" name="q5" value="a"> Utilizar recursos visuais como imagens e esquemas</label>
+          <label><input type="radio" name="q5" value="b"> Falar sem parar durante as aulas</label>
+          <label><input type="radio" name="q5" value="c"> Ignorar a dificuldade auditiva do aluno</label>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 6 -->
+      <div class="question">
+        <p>6. O que os professores devem fazer ao dar instruções a alunos com TPAC?</p>
+        <div class="options">
+          <label><input type="radio" name="q6" value="a"> Reformular ou repetir as instruções de forma simples, confirmando a compreensão</label>
+          <label><input type="radio" name="q6" value="b"> Ignorar se o aluno não compreendeu</label>
+          <label><input type="radio" name="q6" value="c"> Usar instruções complexas</label>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 7 -->
+      <div class="question">
+        <p>7. Qual é uma adaptação recomendada para alunos com TPAC em sala de aula?</p>
+        <div class="options">
+          <label><input type="radio" name="q7" value="a"> Propor atividades somente de leitura silenciosa</label>
+          <label><input type="radio" name="q7" value="b"> Oferecer um local fixo na sala onde o aluno possa ouvir melhor</label>
+          <label><input type="radio" name="q7" value="c"> Ignorar a localização do aluno na sala</label>
+        </div>
+      </div>
+
+      <!-- PERGUNTA 8 -->
+      <div class="question">
+        <p>8. O que pode ser útil para alunos com TPAC?</p>
+        <div class="options">
+          <label><input type="radio" name="q8" value="a"> Uso de fones ou microfones de campo (tecnologias assistivas)</label>
+          <label><input type="radio" name="q8" value="b"> Mais tarefas de leitura</label>
+          <label><input type="radio" name="q8" value="c"> Mais atividades de escrita</label>
+        </div>
+      </div>
+
+      <div style="text-align:center">
+        <button type="submit">Enviar Respostas</button>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    const form          = document.getElementById("quizForm");
+    const quizContainer = document.getElementById("quizContainer");
+
+    const correctAnswers = {
+      q1:"b",
+      q2:"a", 
+      q3:"a", 
+      q4:"a",
+      q5:"a", 
+      q6:"a", 
+      q7:"b", 
+      q8:"a"
+    };
+
+    form.addEventListener("submit", function(e){
+      e.preventDefault();
+
+      let score = 0;
+      for(const key in correctAnswers){
+        if(form.elements[key].value === correctAnswers[key]) score++;
+      }
+
+      const passed = score >= 6; // 6, 7 ou 8 acertos
+      quizContainer.innerHTML = `
+        <h2 style="text-align:center; color:var(--color-main);">
+          Você acertou ${score} de 8 perguntas.
+        </h2>
+        <p style="text-align:center;">
+          ${passed
+            ? "🎉 Parabéns! Você está apto(a) a receber o certificado de conclusão do curso NeuroEduca."
+            : "Você ainda não atingiu a pontuação mínima para receber o certificado. Revise o conteúdo e tente novamente."}
+        </p>
+        <div style="text-align:center;">
+          ${passed
+            ? '<button onclick="alert(\'Certificado em breve!\')">Acesse o seu certificado</button>'
+            : '<button onclick="location.reload()">Refazer Quiz</button>'}
+        </div>
+      `;
+    });
+  </script>
+</body>
+</html>
